@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2project>
+    <name>kupu kupu mencari bunga</name>
+    <description>Game edukasi</description>
+    <version>1.0.0.0</version>
+    <author>rizka ardina</author>
+    <author-email></author-email>
+    <author-website>http://</author-website>
+    <app-id>com.gameedukasi.kupuku</app-id>
+    <unique-id>1ib27l7rjmlqe</unique-id>
+    <saved-with-version>28000</saved-with-version>
+    <used-plugins>
+        <plugin author="Scirra" id="Keyboard" version="1">Keyboard</plugin>
+        <plugin author="Scirra" id="Sprite" version="1">Sprite</plugin>
+        <plugin author="Scirra" id="Text" version="1">Text</plugin>
+        <plugin author="Scirra" id="TiledBg" version="1">Tiled Background</plugin>
+    </used-plugins>
+    <used-behaviors>
+        <behavior author="Scirra" id="EightDir" version="1">8 Direction</behavior>
+        <behavior author="Scirra" id="Flash" version="1">Flash</behavior>
+        <behavior author="Scirra" id="solid" version="1">Solid</behavior>
+    </used-behaviors>
+    <used-effects />
+    <configurations>
+        <configuration exporter-descname="HTML5" exporter-id="html5" name="HTML5" />
+    </configurations>
+    <window-size>
+        <width>854</width>
+        <height>480</height>
+    </window-size>
+    <pixel-rounding>0</pixel-rounding>
+    <preview-effects>1</preview-effects>
+    <use-loader-layout>0</use-loader-layout>
+    <configuration-settings>
+        <prop name="Clear background">Yes</prop>
+        <prop name="Downscaling">Medium quality</prop>
+        <prop name="Enable WebGL">On</prop>
+        <prop name="Fullscreen in browser">Letterbox scale</prop>
+        <prop name="Fullscreen scaling">High quality</prop>
+        <prop name="Loader style">Construct 2 splash</prop>
+        <prop name="Orientations">Any</prop>
+        <prop name="Pause on unfocus">No</prop>
+        <prop name="Physics engine">Box2D asm.js</prop>
+        <prop name="Preload sounds">Yes</prop>
+        <prop name="Preview browser">(default)</prop>
+        <prop name="Sampling">Linear</prop>
+        <prop name="Use high-DPI display">Yes</prop>
+    </configuration-settings>
+    <object-folder>
+        <object-type name="Keyboard" sid="573030891735391">
+            <plugin id="Keyboard" />
+        </object-type>
+        <object-type name="TiledBackground" sid="360908973620039">
+            <plugin id="TiledBg" />
+            <texture original-source="C:\Users\LABKOM 4-35\Downloads\taman bunga bunga.jpg" />
+        </object-type>
+        <object-type name="Sprite" sid="253088059660838">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="Solid" sid="255395502945201">
+                    <behavior id="solid" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="257798238578007" speed="5">
+                    <frame duration="1" hotspotX="0.501639" hotspotY="0.501639" original-source="C:\Users\LABKOM 4-35\Downloads\wooden-cartoon-clock-illustration_2097252-removebg-preview.png">
+                        <collision-poly>
+                            <point x="0.0327869" y="0.0327869" />
+                            <point x="0.498361" y="0.127869" />
+                            <point x="0.845902" y="0.154098" />
+                            <point x="0.862295" y="0.498361" />
+                            <point x="0.967213" y="0.967213" />
+                            <point x="0.498361" y="0.836066" />
+                            <point x="0.157377" y="0.842623" />
+                            <point x="0.144262" y="0.498361" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite2" sid="851866727142774">
+            <plugin id="Sprite" />
+            <behaviors>
+                <behavior-type name="8Direction" sid="484131347307771">
+                    <behavior id="EightDir" />
+                </behavior-type>
+                <behavior-type name="Flash" sid="399531044262377">
+                    <behavior id="Flash" />
+                </behavior-type>
+            </behaviors>
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="542781157045531" speed="5">
+                    <frame duration="1" hotspotX="0.502538" hotspotY="0.5" original-source="C:\Users\LABKOM 4-35\Downloads\download-jukebox-bg-removed.png">
+                        <collision-poly>
+                            <point x="0.383333" y="0.383333" />
+                            <point x="0.5" y="0.283333" />
+                            <point x="0.619444" y="0.380556" />
+                            <point x="0.666667" y="0.5" />
+                            <point x="0.583333" y="0.583333" />
+                            <point x="0.5" y="0.847222" />
+                            <point x="0.294444" y="0.705556" />
+                            <point x="0.338889" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Sprite3" sid="706776993420465">
+            <plugin id="Sprite" />
+            <animation-folder>
+                <animation framecount="1" loop="0" name="Default" pingpong="0" repeatcount="1" repeatto="0" sid="772308652873382" speed="5">
+                    <frame duration="1" hotspotX="0.5" hotspotY="0.5" original-source="C:\Users\LABKOM 4-35\Downloads\008e5ad2e6098cbf05a03ff3060cd37f-removebg-preview.png">
+                        <collision-poly>
+                            <point x="0.254" y="0.254" />
+                            <point x="0.5" y="0.012" />
+                            <point x="0.758" y="0.242" />
+                            <point x="0.668" y="0.668" />
+                            <point x="0.5" y="0.908" />
+                            <point x="0.424" y="0.576" />
+                            <point x="0.22" y="0.5" />
+                        </collision-poly>
+                    </frame>
+                </animation>
+            </animation-folder>
+        </object-type>
+        <object-type name="Text" sid="336694970643308">
+            <plugin id="Text" />
+        </object-type>
+    </object-folder>
+    <families />
+    <layout-folder>
+        <layout>Layout 1.xml</layout>
+    </layout-folder>
+    <event-folder>
+        <event-sheet>Event sheet 1.xml</event-sheet>
+    </event-folder>
+    <global-instances>
+        <global-instance type="Keyboard" uid="0" />
+    </global-instances>
+    <sounds-folder />
+    <music-folder />
+    <files-folder>
+        <file-folder name="Icons">
+            <file name="icon-16.png" />
+            <file name="icon-32.png" />
+            <file name="icon-114.png" />
+            <file name="icon-128.png" />
+            <file name="icon-256.png" />
+            <file name="loading-logo.png" />
+        </file-folder>
+    </files-folder>
+</c2project>

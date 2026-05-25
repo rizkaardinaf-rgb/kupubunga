@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<c2eventsheet>
+    <!--All the 'name' attributes are ignored by Construct 2 - they are there for readability only.-->
+    <name>Event sheet 1</name>
+    <events>
+        <variable constant="0" name="score" sid="354210835769032" static="0" type="number">0</variable>
+        <event-block sid="442753167720004">
+            <conditions>
+                <condition id="-2" name="On start of layout" sid="945828647795468" type="System" />
+            </conditions>
+            <actions />
+        </event-block>
+        <event-block sid="525377945993456">
+            <conditions>
+                <condition id="0" name="On collision with another object" sid="566057906186627" type="Sprite2">
+                    <param id="0" name="Object">Sprite3</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-9" name="Destroy" sid="352402320775980" type="Sprite3" />
+                <action id="-10" name="Add to" sid="370010058193190" type="System">
+                    <param id="0" name="Variable">score</param>
+                    <param id="1" name="Value">1</param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="929550900047536">
+            <conditions>
+                <condition id="-6" name="Every X seconds" sid="154374337347962" type="System">
+                    <param id="0" name="Interval (seconds)">3</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-3" name="Create object" sid="848753484835661" type="System">
+                    <param id="0" name="Object to create">Sprite3</param>
+                    <param id="1" name="Layer">1</param>
+                    <param id="2" name="X">random ( 840 ) </param>
+                    <param id="3" name="Y">random ( 450 ) </param>
+                </action>
+            </actions>
+        </event-block>
+        <event-block sid="601336395085259">
+            <conditions>
+                <condition id="-6" name="Every X seconds" sid="537272705299525" type="System">
+                    <param id="0" name="Interval (seconds)">12</param>
+                </condition>
+            </conditions>
+            <actions>
+                <action id="-9" name="Destroy" sid="816099402636954" type="Sprite3" />
+            </actions>
+        </event-block>
+        <event-block sid="582103253199379">
+            <conditions>
+                <condition id="-1" name="Every tick" sid="834622330585384" type="System" />
+            </conditions>
+            <actions>
+                <action id="0" name="Set text" sid="200934450465507" type="Text">
+                    <param id="0" name="Text">&quot;score&quot;&amp;score</param>
+                </action>
+            </actions>
+        </event-block>
+    </events>
+</c2eventsheet>
